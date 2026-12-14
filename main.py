@@ -1,8 +1,10 @@
 import os
 
-# First draft of the line.
+# Second pass: tightening the wording.
 LINE = (
-    "I saw you eat the last dumpling at 3 a.m. and blame the cat."
+    "I watched you eat your roommate's last dumpling 'to save it "
+    "from expiring', at breakfast I'll blame the cat, but we both "
+    "know who purred."
 )
 
 
