@@ -1,6 +1,6 @@
 import os
 
-# Final: the fridge light keeps the 3 a.m. evidence; the cat is innocent.
+# The fridge light keeps the 3 a.m. evidence; the cat is innocent.
 LINE = (
     "I watched you eat your roommate's last dumpling 'to save it "
     "from expiring'; at breakfast I'll blame the cat, but we both "
@@ -8,8 +8,12 @@ LINE = (
 )
 
 
+GATE = 160  # competition character limit; the dumpling line must fit
+
+
 def entry_line():
     """Return the one line, exactly as it goes to the judge."""
+    assert len(LINE) <= GATE, f"line is {len(LINE)} chars, gate is {GATE}"
     return LINE
 
 
