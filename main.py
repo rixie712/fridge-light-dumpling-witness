@@ -1,6 +1,6 @@
 import os
 
-# Final: the fridge light keeps the 3 a.m. evidence, cat included.
+# Final: the fridge light keeps the 3 a.m. evidence; the cat is innocent.
 LINE = (
     "I watched you eat your roommate's last dumpling 'to save it "
     "from expiring'; at breakfast I'll blame the cat, but we both "
